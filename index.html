@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Mequon Law Offices — Robert E. Holtz, Attorney &amp; CPA | Estate, Real Estate &amp; Business Law, Mequon WI</title>
+<meta name="description" content="Mequon Law Offices — Robert E. Holtz, Attorney &amp; CPA serving the Milwaukee metro. Estate planning, real estate, business law and personal injury, with the rare advantage of a lawyer who is also a CPA." />
+<meta name="theme-color" content="#10243f" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#10243f; --navy2:#17324f; --navy3:#1f3f60; --steel:#42566b; --mist:#eef2f6;
+    --ivory:#f6f2ea; --ivory2:#ece5d7; --paper:#fffdf9; --ink:#15222f; --ink2:#3d4f60;
+    --gold:#b8924e; --gold-d:#977537; --gold-lt:#d3b377; --muted:#5d6b78; --line:#dfe4ea; --line2:#e9e3d6;
+    --rad:3px; --rad-lg:14px; --max:1200px; --shadow:0 34px 70px -40px rgba(16,36,63,.45);
+    --ease:cubic-bezier(.2,.8,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--ivory);color:var(--ink);font-family:"Inter",system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:"Playfair Display",serif;font-weight:600;line-height:1.14;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(22px,5vw,44px)}
+  .kicker{font-family:"Inter";font-weight:600;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d)}
+  .btn{display:inline-flex;align-items:center;gap:.6em;font-family:"Inter";font-weight:600;font-size:.93rem;padding:1em 1.9em;border-radius:var(--rad);cursor:pointer;border:1px solid transparent;transition:transform .3s var(--ease),background .3s,color .3s}
+  .btn-gold{background:var(--gold);color:#1a1205}.btn-gold:hover{background:var(--gold-d);transform:translateY(-3px)}
+  .btn-navy{background:var(--navy);color:var(--ivory)}.btn-navy:hover{background:var(--navy2);transform:translateY(-3px)}
+  .btn-line{background:transparent;color:var(--navy);border-color:var(--navy)}.btn-line:hover{background:var(--navy);color:var(--ivory);transform:translateY(-3px)}
+  .btn-ghost{background:transparent;color:var(--ivory);border-color:rgba(255,255,255,.4)}.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:var(--gold-lt);transform:translateY(-3px)}
+
+  .brand{display:flex;align-items:center;gap:.7rem}
+  .brand .m{width:42px;height:42px;flex:none}
+  .brand .t b{font-family:"Playfair Display";font-weight:700;font-size:1.1rem;display:block;line-height:1.1}
+  .brand .t span{font-size:.6rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(246,242,234,.82);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.4s}
+  header.nav.scrolled{border-color:var(--line2);background:rgba(255,253,249,.96)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:82px}
+  nav.links{display:flex;gap:2.1rem;align-items:center}
+  nav.links a{font-size:.9rem;color:var(--ink2);font-weight:500;transition:color .2s}
+  nav.links a:hover{color:var(--gold-d)}
+  .burger{display:none;background:none;border:1px solid var(--line2);border-radius:var(--rad);width:46px;height:46px;cursor:pointer;color:var(--ink);align-items:center;justify-content:center}
+  @media(max-width:960px){nav.links{display:none}.nav .btn{display:none}.burger{display:flex}}
+
+  /* hero — two column with credential panel */
+  .hero{background:linear-gradient(180deg,var(--ivory),var(--ivory2));border-bottom:1px solid var(--line2)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;padding:clamp(50px,7vw,96px) 0}
+  @media(max-width:920px){.hero-grid{grid-template-columns:1fr;gap:2.6rem}}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.7rem);font-weight:700;margin:1.1rem 0 1.3rem}
+  .hero h1 em{font-style:italic;color:var(--gold-d)}
+  .hero p.lead{font-size:clamp(1.08rem,2vw,1.26rem);color:var(--ink2);max-width:50ch;margin-bottom:2.2rem}
+  .hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+  .cred-panel{background:var(--navy);color:var(--ivory);border-radius:var(--rad-lg);padding:2.2rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .cred-panel::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:38px 38px;mask-image:radial-gradient(ellipse at 80% 0,#000,transparent 70%)}
+  .cred-panel>*{position:relative;z-index:1}
+  .cred-panel .ph{font-family:"Playfair Display";font-size:1.5rem;color:#fff;margin-bottom:.3rem}
+  .cred-panel .role{color:var(--gold-lt);font-size:.9rem;margin-bottom:1.4rem;font-weight:500}
+  .cred-panel ul{list-style:none;display:flex;flex-direction:column;gap:.9rem}
+  .cred-panel li{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:rgba(246,242,234,.9);padding-bottom:.9rem;border-bottom:1px solid rgba(255,255,255,.1)}
+  .cred-panel li:last-child{border-bottom:none;padding-bottom:0}
+  .cred-panel li svg{color:var(--gold-lt);flex:none;margin-top:3px}
+
+  section{padding:clamp(66px,9vw,120px) 0}
+  .sec-head{max-width:650px}
+  .sec-head.center{margin:0 auto;text-align:center}
+  .sec-head h2{font-size:clamp(2.1rem,4.6vw,3.3rem);margin:.9rem 0 1rem}
+  .sec-head p{color:var(--muted);font-size:1.06rem}
+
+  /* services as rows */
+  .svc-list{margin-top:2.6rem;border-top:1px solid var(--line)}
+  .svc-row{display:grid;grid-template-columns:auto 1fr auto;gap:1.8rem;align-items:center;padding:1.9rem 1rem;border-bottom:1px solid var(--line);transition:background .35s,padding .35s var(--ease)}
+  .svc-row:hover{background:var(--paper);padding-left:1.6rem}
+  .svc-row .no{font-family:"Playfair Display";font-size:1.5rem;color:var(--gold-d);min-width:2.4rem}
+  .svc-row .mid h3{font-size:1.5rem;font-weight:600}
+  .svc-row .mid p{color:var(--muted);font-size:.95rem;margin-top:.25rem;max-width:62ch}
+  .svc-row .arr{color:var(--gold-d);opacity:0;transform:translateX(-8px);transition:.35s var(--ease)}
+  .svc-row:hover .arr{opacity:1;transform:none}
+  @media(max-width:620px){.svc-row{grid-template-columns:auto 1fr;gap:1rem}.svc-row .arr{display:none}}
+
+  /* about */
+  .about{background:var(--paper);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+  .about-copy h2{font-size:clamp(2rem,4.4vw,3rem);margin:.8rem 0 1.1rem}
+  .about-copy p{color:var(--ink2);margin-bottom:1rem}
+  .about-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--rad-lg);overflow:hidden}
+  .about-stats .s{background:var(--ivory);padding:1.8rem}
+  .about-stats .s b{font-family:"Playfair Display";font-size:1.9rem;color:var(--navy);display:block}
+  .about-stats .s span{color:var(--muted);font-size:.88rem}
+
+  /* community band */
+  .band{background:var(--navy);color:var(--ivory);text-align:center;position:relative;overflow:hidden}
+  .band::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:50px 50px;mask-image:radial-gradient(ellipse at 50% 0,#000,transparent 78%)}
+  .band .wrap{position:relative;z-index:1}
+  .band blockquote{font-family:"Playfair Display";font-style:italic;font-size:clamp(1.5rem,3.4vw,2.4rem);color:#fff;max-width:20ch;margin:0 auto;line-height:1.3}
+  .band .roles{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:2.4rem;color:var(--gold-lt);font-size:.9rem}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+  @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+  .contact-copy h2{font-size:clamp(2rem,4.4vw,3rem);margin:.8rem 0 1.1rem}
+  .contact-copy p{color:var(--ink2);margin-bottom:1.4rem}
+  .cinfo{list-style:none;margin-top:1.4rem}
+  .cinfo li{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-top:1px solid var(--line)}
+  .cinfo li svg{color:var(--gold-d);flex:none;margin-top:3px}
+  .cinfo b{display:block;font-weight:600;font-size:.95rem}.cinfo span{color:var(--muted);font-size:.92rem}
+  .book-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad-lg);padding:clamp(1.8rem,4vw,2.6rem);box-shadow:var(--shadow)}
+  .fld{margin-bottom:1.1rem}
+  .fld label{display:block;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.45rem;font-weight:600}
+  .fld input,.fld select,.fld textarea{width:100%;background:var(--mist);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;color:var(--ink);font-family:"Inter";font-size:.98rem;transition:border-color .2s,box-shadow .2s}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--navy3);box-shadow:0 0 0 3px rgba(31,63,96,.12)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}@media(max-width:520px){.row2{grid-template-columns:1fr}}
+  .formnote{display:none;background:rgba(31,63,96,.1);border:1px solid var(--navy3);border-radius:var(--rad);padding:1rem;color:var(--navy);font-size:.92rem;margin-bottom:1rem}
+  .formnote.on{display:block}
+  .book-card .btn{width:100%;justify-content:center}
+  .demo-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:.9rem}
+
+  footer{background:var(--navy2);color:rgba(246,242,234,.64);padding:3.4rem 0 2rem}
+  .f-top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:2rem}
+  .f-top .brand .t b{color:#fff}
+  .f-top p{max-width:34ch;margin-top:.9rem;font-size:.9rem}
+  .f-cols{display:flex;gap:3rem;flex-wrap:wrap}
+  .f-col h5{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:.9rem}
+  .f-col a,.f-col span{display:block;color:rgba(246,242,234,.64);font-size:.9rem;margin-bottom:.5rem}
+  .f-col a:hover{color:#fff}
+  .f-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+  .disclaimer{font-size:.76rem;color:rgba(246,242,234,.6);margin-top:1rem;max-width:72ch;line-height:1.5}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+  .reveal.in{opacity:1;transform:none}.no-js .reveal{opacity:1;transform:none}
+  .load{opacity:0;transform:translateY(22px);animation:rise .9s var(--ease) forwards}
+  .load.d1{animation-delay:.08s}.load.d2{animation-delay:.2s}.load.d3{animation-delay:.32s}.load.d4{animation-delay:.44s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.reveal,.load{opacity:1;transform:none;animation:none}}
+  .msheet{position:fixed;inset:0;z-index:70;background:var(--ivory);display:none;flex-direction:column;padding:2rem clamp(22px,6vw,44px)}
+  .msheet.on{display:flex}.msheet .mtop{display:flex;justify-content:space-between;align-items:center;height:56px}
+  .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
+  .msheet nav a{font-family:"Playfair Display";font-size:1.9rem;padding:.6rem 0;border-bottom:1px solid var(--line2)}
+  .mclose{background:none;border:1px solid var(--line2);border-radius:var(--rad);width:46px;height:46px;color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Mequon Law Offices — home">
+      <svg class="m" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="7" fill="#10243f"/><path d="M24 10l12 6v3H12v-3l12-6z" fill="#d3b377"/><path d="M16 21v11M24 21v11M32 21v11" stroke="#d3b377" stroke-width="2"/><path d="M12 33h24v3H12z" fill="#d3b377"/></svg>
+      <span class="t"><b>Mequon Law Offices</b><span>Robert E. Holtz · Attorney &amp; CPA</span></span>
+    </a>
+    <nav class="links">
+      <a href="#services">Practice Areas</a>
+      <a href="#about">About</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-navy">Schedule a Consultation</a>
+    <button class="burger" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<div class="msheet" id="msheet">
+  <div class="mtop"><span class="brand"><span class="t"><b>Mequon Law Offices</b></span></span><button class="mclose" id="mclose" aria-label="Close">✕</button></div>
+  <nav><a href="#services" class="mlink">Practice Areas</a><a href="#about" class="mlink">About</a><a href="#community" class="mlink">Community</a><a href="#contact" class="mlink">Contact</a></nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker load d1">Mequon, Wisconsin · Serving the Milwaukee metro</span>
+        <h1 class="load d2">A lawyer who is also a <em>CPA</em>.</h1>
+        <p class="lead load d3">Robert E. Holtz brings four decades of law and accounting to estate planning, real estate, business and personal-injury matters — a dual perspective most firms simply can't offer.</p>
+        <div class="hero-cta load d4">
+          <a href="#contact" class="btn btn-gold">Schedule a Consultation</a>
+          <a href="#services" class="btn btn-line">Practice Areas</a>
+        </div>
+      </div>
+      <aside class="cred-panel load d3">
+        <div class="ph">Robert E. (Rob) Holtz</div>
+        <div class="role">Founder · Attorney &amp; Certified Public Accountant</div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> <span>UW Law School, 1985 — graduated <em>cum laude</em></span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Wisconsin Certified Public Accountant since 1987</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Past President, Ozaukee County Bar Association</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Past President, Mequon-Thiensville Chamber &amp; Rotary</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Practice areas</span>
+        <h2>Counsel across the matters that shape a life and a business.</h2>
+        <p>One trusted advisor for the legal and financial decisions that matter most.</p>
+      </div>
+      <div class="svc-list">
+        <div class="svc-row reveal"><div class="no">01</div><div class="mid"><h3>Estate Planning</h3><p>Wills, trusts and estate plans structured with a CPA's eye for the tax and financial detail most plans overlook.</p></div><div class="arr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+        <div class="svc-row reveal"><div class="no">02</div><div class="mid"><h3>Real Estate</h3><p>Residential and commercial transactions handled cleanly from purchase and sale through closing.</p></div><div class="arr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+        <div class="svc-row reveal"><div class="no">03</div><div class="mid"><h3>Business Law</h3><p>Formation, contracts and the day-to-day counsel small businesses need, informed by real accounting expertise.</p></div><div class="arr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+        <div class="svc-row reveal"><div class="no">04</div><div class="mid"><h3>Personal Injury</h3><p>Straightforward, attentive representation when an injury has turned your life upside down.</p></div><div class="arr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div class="about-copy reveal">
+        <span class="kicker">About the firm</span>
+        <h2>Two professions, one trusted advisor.</h2>
+        <p>Rob Holtz founded Mequon Law Offices to give families and businesses something unusual: a single advisor who understands both the law and the numbers behind every decision.</p>
+        <p>Admitted to the Wisconsin bar in 1985 and a CPA since 1987, Rob pairs decades of legal experience with genuine accounting expertise — and a long record of service to the Mequon-Thiensville community he calls home.</p>
+      </div>
+      <div class="about-stats reveal">
+        <div class="s"><b>1985</b><span>Admitted to the Wisconsin Bar</span></div>
+        <div class="s"><b>1987</b><span>Wisconsin CPA since</span></div>
+        <div class="s"><b>Attorney<br>+ CPA</b><span>A dual credential few firms offer</span></div>
+        <div class="s"><b>Local</b><span>Rooted in the Mequon-Thiensville community</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" class="band">
+    <div class="wrap">
+      <blockquote class="reveal">"Good counsel comes from knowing both the law and the ledger."</blockquote>
+      <div class="roles reveal">
+        <span>Past President · Ozaukee County Bar</span>
+        <span>Past President · Mequon-Thiensville Chamber</span>
+        <span>Past President · Thiensville-Mequon Rotary</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy reveal">
+        <span class="kicker">Get in touch</span>
+        <h2>Let's talk through your situation.</h2>
+        <p>Whether it's an estate plan, a property transaction or a business question, reach out to arrange a consultation with Rob.</p>
+        <ul class="cinfo">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Mequon, Wisconsin</b><span>Serving Ozaukee County &amp; the greater Milwaukee metro</span></div></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><b>Consultations by appointment</b><span>Send a note using the form and Rob will follow up directly.</span></div></li>
+        </ul>
+      </div>
+      <form class="book-card reveal" id="bkform" novalidate>
+        <div class="formnote" id="formnote">Thank you — your request has been noted in this preview. To go live, connect this form to the firm's email.</div>
+        <div class="row2"><div class="fld"><label for="n">Full name</label><input id="n" type="text" required placeholder="Your name"></div><div class="fld"><label for="p">Phone</label><input id="p" type="tel" placeholder="Your number"></div></div>
+        <div class="fld"><label for="e">Email</label><input id="e" type="email" required placeholder="you@email.com"></div>
+        <div class="fld"><label for="s">Practice area</label><select id="s"><option>Estate planning</option><option>Real estate</option><option>Business law</option><option>Personal injury</option><option>Not sure — I'd like advice</option></select></div>
+        <div class="fld"><label for="m">How can we help?</label><textarea id="m" rows="3" placeholder="Tell us briefly about your matter…"></textarea></div>
+        <button type="submit" class="btn btn-gold">Request a Consultation</button>
+        <p class="demo-note">This is a website preview — the form does not send messages yet.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <span class="brand"><svg class="m" viewBox="0 0 48 48" fill="none" style="width:40px;height:40px"><rect width="48" height="48" rx="7" fill="#17324f"/><path d="M24 10l12 6v3H12v-3l12-6z" fill="#d3b377"/><path d="M12 33h24v3H12z" fill="#d3b377"/></svg><span class="t"><b>Mequon Law Offices</b><span style="color:var(--gold-lt)">Robert E. Holtz · Attorney &amp; CPA</span></span></span>
+        <p>Estate, real estate, business and personal-injury counsel for the Milwaukee metro.</p>
+      </div>
+      <div class="f-cols">
+        <div class="f-col"><h5>Practice</h5><a href="#services">Estate planning</a><a href="#services">Real estate</a><a href="#services">Business law</a><a href="#services">Personal injury</a></div>
+        <div class="f-col"><h5>Firm</h5><a href="#about">About Rob</a><a href="#community">Community</a><a href="#contact">Contact</a></div>
+        <div class="f-col"><h5>Area</h5><span>Mequon, WI</span><span>Ozaukee County</span><span>Milwaukee metro</span></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr"></span> Mequon Law Offices. All rights reserved.</span>
+      <span>Attorney since 1985 · Wisconsin CPA since 1987</span>
+    </div>
+    <p class="disclaimer">Independent website redesign proposal prepared by Ahsan Saleem. Not affiliated with, endorsed by, or the official website of Mequon Law Offices. Shown for design-review purposes only. This page does not provide legal advice.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>12)};onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  var sheet=document.getElementById('msheet');
+  document.getElementById('burger').addEventListener('click',function(){sheet.classList.add('on')});
+  document.getElementById('mclose').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.querySelectorAll('.mlink').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('on')})});
+  var form=document.getElementById('bkform');
+  form.addEventListener('submit',function(e){e.preventDefault();if(!form.checkValidity()){form.reportValidity();return;}document.getElementById('formnote').classList.add('on');form.querySelector('button[type="submit"]').textContent='Request noted (preview)';document.getElementById('formnote').scrollIntoView({behavior:'smooth',block:'center'});});
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -50px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
